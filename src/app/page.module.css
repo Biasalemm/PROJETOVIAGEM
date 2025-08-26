@@ -1,0 +1,94 @@
+.titulo {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #0002;
+  padding: 32px 24px;
+}
+
+.titulo h2 {
+  font-size: 2rem;
+  color: #1e88e5;
+  margin-bottom: 16px;
+}
+
+.titulo h3 {
+  margin-top: 32px;
+  color: #1565c0;
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  
+}
+
+.titulo p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.secao {
+  margin-top: 32px;
+  max-width: 900px;
+ align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.card, .promoCard {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+  padding: 16px;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s;
+  text-align: center;
+}
+
+.card:hover, .promoCard:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 4px 16px #0002;
+}
+
+.img {
+  border-radius: 8px;
+  margin-bottom: 16px;
+  margin-right: 20px;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.preco {
+  color: #1e88e5;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.promocoes {
+  margin-top: 40px;
+  background: hsl(205, 87%, 94%);
+  border-radius: 16px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px 24px;
+  box-shadow: 0 2px 12px #0002;
+}
+
+.precoPromo {
+  color: #d84315;
+  font-weight: bold;
+   font-size: 1.2rem;
+  margin-top: 8px;
+}

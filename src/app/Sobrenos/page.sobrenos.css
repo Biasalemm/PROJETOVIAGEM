@@ -1,0 +1,48 @@
+.sobrenos-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  background: #e3f2fd;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px #0002;
+  padding: 36px 28px;
+  text-align: center;
+}
+
+.sobrenos-titulo {
+  color: #1976d2;
+  font-size: 2rem;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+.sobrenos-texto {
+  color: #333;
+  font-size: 1.13rem;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+.sobrenos-destaque {
+  color: #fff;
+  background: #1976d2;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-size: 1.15rem;
+  font-weight: bold;
+  margin-top: 22px;
+  box-shadow: 0 2px 8px #1976d233;
+}
+
+.sobrenos-img-container {
+  display: flex;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.sobrenos-img {
+  width: 340px;
+  max-width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #0001;
+  border: 3px solid #90caf9;
+}
